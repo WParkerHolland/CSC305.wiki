@@ -1,0 +1,3 @@
+## About QuickWrite
+
+We have developed a social media app where users can respond to a timed creative writing prompt then share the response with other users. The prompt changes on a daily basis, so people can see how others respond to the same prompt under the same time constraint. Each prompt is fairly easy in difficulty, as this app is designed specifically with creative writing in mind. Each day, when the user logs in a new prompt will appear. The user is given 15 minutes to complete the prompt and can select an 'anonymous' posting mode if they choose to stay private. Users can view other responses for that day or search other users by username and view the responses they have submitted in the past.
