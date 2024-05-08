@@ -102,8 +102,27 @@ To display the like counter for the response, if there is no current likes assig
 
 # Profile Screen
 
+### Display User information
+This screen's main purpose is to display the user's personal information such as their picture, username, and email address associated with the account.
 
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_14.PNG)
 
+### Take New Photo
+Using Thunkable's built in 'photo from camera' function, we are able to upload a photo taken directly from the user's device and store this as the property of 'picture' under their user ID within the RTDB.
 
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_15.PNG)
+
+### Choose Photo From Library
+Using Thunkable's built in 'photo from photo library' function, similarly to the Take New Photo logic, we are able to upload a photo directly from the user's photo library and store this as the property of 'picture' under their user ID within the RTDB.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_16.PNG)
+
+### Change Username
+This gives the user the option to change their initially chosen username from sign up. If the new username entered is valid (between 4 and 16 characters) then 3 things will happen:
+1. The user's username is set to 'null' within the 'userNames' object in the RTDB, this is how users are searched for and is a complete set of all user ID's and corresponding usernames.
+2. The user's username is set to the text inputted by the user
+3. The username is set to the corresponding user ID within the 'userNames' object in the RTDB.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_17.PNG)
 
 
