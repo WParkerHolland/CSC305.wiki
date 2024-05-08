@@ -129,3 +129,35 @@ This gives the user the option to change their initially chosen username from si
 This screen is similar to that of the Profile Screen, in the sense that it displays the searched user's picture, username, and most recent shared prompt. Using the app variable 'otherUserID' obtained from the Home Screen search logic, the user's information is retrieved from the RTDB using their ID.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_18.PNG)
+
+# Prompt Screen
+
+### Prompt Timer
+This screen initializes the app variables:
+
+* MINUTES
+> This is initialized at 14 and is to keep track of each minute the user has left in the countdown. 
+* SECONDS
+> This is initialized at 59 and is to keep track of each second the user has left within each minute. 
+* CanWrite
+> This is initialized as 'true' and keeps track of then the user is out of time on the countdown and the prompt is automatically submitted.
+
+While the variable 'CanWrite' is true, 'MINUTE' is decremented by 1 each time 'SECONDS' reaches < 0. 'SECONDS' is decremented by 1 every second using the built in wait logic in Thunkable. When 'SECONDS' reaches < 0 'MINUTE' is decremented as well as 'SECONDS' is reset to 59. When 'CanWrite' is false, the prompt is automatically submitted using the 'submitPrompt' function.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_19.PNG)
+
+### Prompt Submission
+Each time a new prompt is submitted, it must be added to the RTDB. 
+* A new JSON object is created of the response containing the user ID of the author, the response text itself, if it is anonymous, and initializing the responses likes at 1.
+* This object is stored in the RTDB within the prompts/ cloud variable under the date when the response was submitted.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_20.PNG)
+
+* The same thing is done to store the response within the users/ cloud variable and is stored under the user's ID rather than the current date.
+* The user is then navigated to the Home Screen.
+
+# Other Prompts Screen
+
+
+
+
