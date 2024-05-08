@@ -86,6 +86,23 @@ These two buttons navigate the user to separate app pages, one for viewing and r
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_9.PNG)
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_10.PNG)
 
+### Display User's Daily Response
+
+The main function of the Home Screen is to show the user's their prompt response for the day and to give the user choices for navigation. If the user does not select 'anonymous' mode during prompt submission, the user's response is pulled from the RTDB and displayed on the screen.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_11.PNG)
+
+If the User selects the 'anonymous' mode during prompt submission, the user's prompt is stored under the property 'anonymous' within the RTDB and this is displayed on the screen.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_12.PNG)
+
+To display the like counter for the response, if there is no current likes assign it 1. If it has likes from other users, display this integer. This is stored within the RTDB under the 'likes' property of each response.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_13.PNG)
+
+# Profile Screen
+
+
 
 
 
