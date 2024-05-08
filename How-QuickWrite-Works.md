@@ -18,19 +18,19 @@ This screen begins by initializing 3 app variables that have a multitude of func
 
 ## Block Logic
 
-If a previously used email and password is detected using Firebase Authentication (they are not null), then set the email and password boxes to both the username and password.
+* If a previously used email and password is detected using Firebase Authentication (they are not null), then set the email and password boxes to both the username and password.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_1.PNG)
 
-To set the correct date, making sure it is uniform for all users regardless of location, a time zone web API is used. The date based on NY time zone is called and the substring for the date in year-month-day is set to the current date.
+* To set the correct date, making sure it is uniform for all users regardless of location, a time zone web API is used. The date based on NY time zone is called and the substring for the date in year-month-day is set to the current date.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_2.PNG)
 
-If the user signing in does not have a username, navigate them to the username screen where they will pick one. This will be stored in the Firebase RTDB within the user's ID. The date is also stored within the RTDB as the user's last login.
+* If the user signing in does not have a username, navigate them to the username screen where they will pick one. This will be stored in the Firebase RTDB within the user's ID. The date is also stored within the RTDB as the user's last login.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_3.PNG)
 
-If the user is signing in for the first time that day, navigate them directly to the Prompt Screen where they will answer the new daily prompt. If they have logged in, navigate them to the home page. The date is also stored within the RTDB as the user's last login.
+* If the user is signing in for the first time that day, navigate them directly to the Prompt Screen where they will answer the new daily prompt. If they have logged in, navigate them to the home page. The date is also stored within the RTDB as the user's last login.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_4.PNG)
 
