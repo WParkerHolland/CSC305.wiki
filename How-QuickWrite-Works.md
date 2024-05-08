@@ -35,3 +35,8 @@ If the user is signing in for the first time that day, navigate them directly to
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_4.PNG)
 
 # Sign Up Screen
+
+* This screen, similar to the sign in screen, uses Google Firebase Authentication. 
+* If the two passwords the user gives are not the same, an error message is given and the user has to resubmit the chosen password.
+* Using Firebase Authentication, if the email given is valid and the passwords match/are valid, they will be prompted to validate their email.
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_5.PNG)
