@@ -22,7 +22,7 @@ This screen begins by initializing 3 app variables that have a multitude of func
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_1.PNG)
 
-* To set the correct date, making sure it is uniform for all users regardless of location, a time zone web API is used (you can find more information on this here: [Time Zone API](https://github.com/WParkerHolland/CSC305/wiki/Time-Zone-API-Used)). The date based on NY time zone is called and the substring for the date in year-month-day is set to the current date.
+* To set the correct date, making sure it is uniform for all users regardless of location, a time zone web API is used (you can find more information on this here: [Time Zone API](https://github.com/WParkerHolland/CSC305/wiki/Time-Zone-API)). The date based on NY time zone is called and the substring for the date in year-month-day is set to the current date.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_2.PNG)
 
