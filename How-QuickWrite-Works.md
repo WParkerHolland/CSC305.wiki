@@ -30,13 +30,26 @@ If the user signing in does not have a username, navigate them to the username s
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_3.PNG)
 
-If the user is signing in for the first time that day, navigate them directly to the prompt screen where they will answer the new daily prompt. If they have logged in, navigate them to the home page. The date is also stored within the RTDB as the user's last login.
+If the user is signing in for the first time that day, navigate them directly to the Prompt Screen where they will answer the new daily prompt. If they have logged in, navigate them to the home page. The date is also stored within the RTDB as the user's last login.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_4.PNG)
 
 # Sign Up Screen
 
-* This screen, similar to the sign in screen, uses Google Firebase Authentication. 
+This screen, similar to the sign in screen, uses Google Firebase Authentication. 
 * If the two passwords the user gives are not the same, an error message is given and the user has to resubmit the chosen password.
 * Using Firebase Authentication, if the email given is valid and the passwords match/are valid, they will be prompted to validate their email.
+
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_5.PNG)
+
+# Username Screen
+
+The user is only prompted to the username screen if they are new users and do not have a username yet, they will create one here. This screen uses Google Firebase Real Time Database (RTDB).
+
+* The logic first checks if the users inputted username is valid (must be 4-16 characters long).
+* If so, the username is stored in two separate areas in the Google Firebase RTDB connected to the user's unique user id.
+* The user is then navigated to the Prompt Screen.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_6.PNG)
+
+# Home Screen
