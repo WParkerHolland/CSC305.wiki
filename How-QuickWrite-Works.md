@@ -1,1 +1,33 @@
-QuickWrite
+# Sign In Screen
+This screen begins by initializing 3 app variables that have a multitude of functions within the different app screens. App variables **reset** after each user session. It also initializes 2 stored variables accessed through the use of Google Firebase Authentication.
+
+1. app variable date 
+> This is used to store the current of the user when they sign up.
+
+2. stored variable password
+> This is used to store the users previously inputted password , making recurring sign ins quick and easy.
+
+3. stored variable email
+> This is used to store the users previously inputted email address, making recurring sign ins quick and easy.
+
+4. app variable sessionEmail
+> This is used to store the user's inputted email address.
+
+5. app variable userID
+> This is used to store the user's inputted password.
+
+## Block Logic
+
+If a previously used email and password is detected using Firebase Authentication (they are not null), then set the email and password boxes to both the username and password.
+[Pic 1]
+
+To set the correct date, making sure it is uniform for all users regardless of location, a time zone web API is used. The date based on NY time zone is called and the substring for the date in year-month-day is set to the current date.  
+[pic 2]
+
+If the user signing in does not have a username, navigate them to the username screen where they will pick one. This will be stored in the Firebase RTDB within the user's ID. The date is also stored within the RTDB as the user's last login.
+[pic 3]
+
+If the user is signing in for the first time that day, navigate them directly to the prompt screen where they will answer the new daily prompt. If they have logged in, navigate them to the home page. The date is also stored within the RTDB as the user's last login.
+[pic 4]
+
+# Sign Up Screen
