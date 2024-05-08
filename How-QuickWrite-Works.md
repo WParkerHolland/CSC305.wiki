@@ -53,3 +53,40 @@ The user is only prompted to the username screen if they are new users and do no
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_6.PNG)
 
 # Home Screen
+
+### User Search Feature
+
+* The app variable otherUserID is initialized to " ", this will be used in the username search logic.
+* When the search button is pressed, see if a user ID contains the username that is inputted in the search bar (if not null) within the RTDB.
+* If the username exists in the database, set otherUserID to the matching usernames user ID. This will be used later on in the other profile screen, allowing for the searched user's information to be displayed to the current user.
+* Then navigate the user to the Other Profile Screen.
+* If the username does not exist, show the designated error message.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_7.PNG)
+
+### Hamburger List 
+
+In this screen and others navigated to after the sign in process, the user can click the hamburger list in the top left hand corner of the UI. This will give the user multiple **navigation** options. On this specific page, the user will be prompted with the options to:
+
+1. Sign Out 
+> This will navigate you to the Sign Out Screen where you are able to sign out of your account.
+2. Rate App
+> This will navigate you to the Rating Screen where you are able to rate the app out of 10 (used to collect NPS metric within the app).
+3. Profile
+> This will navigate you to the Profile Screen where you are able to see your profile.
+
+This is used throughout the app with the same logic and functionality, however some of app screens have different navigation options.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_8.PNG)
+
+### Practice Prompts & View Others Buttons
+
+These two buttons navigate the user to separate app pages, one for viewing and responding to practice prompts (PracticePrompts) and another to view other user's responses to the daily prompt (Other Prompts Screen).
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_9.PNG)
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_10.PNG)
+
+
+
+
+
