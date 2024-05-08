@@ -125,4 +125,7 @@ This gives the user the option to change their initially chosen username from si
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_17.PNG)
 
+# Other Profile Screen
+This screen is similar to that of the Profile Screen, in the sense that it displays the searched user's picture, username, and most recent shared prompt. Using the app variable 'otherUserID' obtained from the Home Screen search logic, the user's information is retrieved from the RTDB using their ID.
 
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_18.PNG)
