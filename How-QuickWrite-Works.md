@@ -170,7 +170,9 @@ This function initializes multiple new app variables that will be explained thro
 
 2. Else if the user submitted the response matching the 'promptsCounter' number **or** there is an anonymous response matching the 'promptsCounter' number **or** the 'responsesArray' contains 'promptsCounter' number,
 > * 'promptsCounter' is an integer to keep track of each response in the 'responsesArray' that has been viewed by the user
+
 > If either of these are true, make sure that 'responsesArray' contains 'promptsCounter' number and if it does not add it to it.
+
 > Then randomly choose another 'promptsCounter' from 0 and 'totalPrompts' - 1 and then call the updatePromptLabel again.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_24.PNG)
