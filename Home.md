@@ -7,4 +7,4 @@ Welcome to the QuickWrite wiki!
 3. [Our Tech Stack](https://github.com/WParkerHolland/CSC305/wiki/Our-Tech-Stack)
 4. [How QuickWrite Works](https://github.com/WParkerHolland/CSC305/wiki/How-QuickWrite-Works)
 5. [Time Zone API](https://github.com/WParkerHolland/CSC305/wiki/Time-Zone-API)
-6. [The Database Schema](https://github.com/WParkerHolland/CSC305/wiki/The-Database-Schema)
+6. [The Database Schema](https://github.com/WParkerHolland/CSC305/wiki/Our-Database-Schema)
