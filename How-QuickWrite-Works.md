@@ -164,6 +164,7 @@ This function initializes multiple new app variables that will be explained thro
 1. If the length of 'responsesArray' > 'totalPrompts' - 1,
 > * 'responsesArray' is an array of all the number of responses for that day's prompt, used to keep track of which response has been viewed already
 > * 'totalPrompts' is the number of total responses submitted for that day. Each time this screen opens, the promptsWritten property is obtained from the RTDB and stored as this app variable.
+
 > This means that we have traversed through all the responses or there were none to begin with and the prompt label's text is displayed as "You have seen all public prompts submitted today." 
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_23.PNG)
