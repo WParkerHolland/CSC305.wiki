@@ -195,5 +195,24 @@ This screen initializes the app variable 'otherPromptUserID' which is used to ke
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_21.PNG)
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_22.PNG)
 
+# Practice Prompts Screen
+This screen displays a randomized practice prompt that is selected from the RTDB and displays it to the user.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_26.PNG)
+
+# Sign Out Screen
+This screen gives the users 3 different options, they can either sign out, stay signed in, or reset their password.
+
+If the user signs out they are logged out using Firebase and navigated back to the Sign In Screen.
+
+If the user stays signed in, they are navigated directly back to the Home Screen.
+
+If the user chooses to reset their password, they are directed on how to reset their password via their email through Firebase.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_27.PNG)
+
+# Rating Screen
+
+
 
 
