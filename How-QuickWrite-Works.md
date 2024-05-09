@@ -157,7 +157,37 @@ Each time a new prompt is submitted, it must be added to the RTDB.
 * The user is then navigated to the Home Screen.
 
 # Other Prompts Screen
+This screen allows you to see other user's responses to the daily prompt and allows you to visit their profile if you choose to do so. 
 
+### Update Prompt Function
+This function initializes multiple new app variables that will be explained throughout this explanation. The function contains three major statements:
+1. If the length of 'responsesArray' > 'totalPrompts' - 1,
+> * 'responsesArray' is an array of all the number of responses for that day's prompt, used to keep track of which response has been viewed already
+> * 'totalPrompts' is the number of total responses submitted for that day. Each time this screen opens, the promptsWritten property is obtained from the RTDB and stored as this app variable.
+> This means that we have traversed through all the responses or there were none to begin with and the prompt label's text is displayed as "You have seen all public prompts submitted today." 
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_23.PNG)
+
+2. Else if the user submitted the response matching the 'promptsCounter' number or there is an anonymous response matching the 'promptsCounter' number or the 'responsesArray' contains 'promptsCounter' number,
+> * 'promptsCounter' is an integer to keep track of each response in the 'responsesArray' that has been viewed by the user
+> If either of these are true, make sure that 'responsesArray' contains 'promptsCounter' number and if it does not add it to it.
+> Then randomly choose another 'promptsCounter' from 0 and 'totalPrompts' - 1 and then call the updatePromptLabel again.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_24.PNG)
+
+3. Else (if the response has not been viewed yet),
+> Set the author's information to the UI via the use of the 'promptsCounter'.
+> * 'thePrompt' is an app variable that is used to store the currently displayed prompt.
+> Set 'thePrompt' to the property of the users prompt for that given date.
+> Lastly, add the 'promptsCounter' number to the 'responsesArray' and display 'thePrompt' as the current prompt label.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_25.PNG)
+
+### Visiting Author's Profile
+This screen initializes the app variable 'otherPromptUserID' which is used to keep track of each prompt's author. For each prompt that is viewed, the user ID of that author will be set to the 'otherPromptUserID' variable and from here, if the user would like to visit the author's profile, the app variable 'otherUserID' will be set to this before navigation. If you would like to visit a user's profile you can simply click on either their profile picture or their username, and you will be directed to their corresponding Other Profile Screen.
+
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_21.PNG)
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_22.PNG)
 
 
 
