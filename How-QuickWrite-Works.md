@@ -212,7 +212,8 @@ If the user chooses to reset their password, they are directed on how to reset t
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_27.PNG)
 
 # Rating Screen
+When the rating screen opens the user is prompted to rate the app 1-10 using star icons. This rating is saved as a cloud variable called /stars within the rating object and is saved in the RTDB by the user's user ID. After the rating the user can give additional feedback and this is then saved as the cloud variable /reason within that user's rating.
 
+The user is then navigated directly to the Home Screen.
 
-
-
+![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_28.PNG)
