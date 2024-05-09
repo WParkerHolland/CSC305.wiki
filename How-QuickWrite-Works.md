@@ -177,8 +177,11 @@ This function initializes multiple new app variables that will be explained thro
 
 3. Else (if the response has not been viewed yet),
 > Set the author's information to the UI via the use of the 'promptsCounter'.
+
 > * 'thePrompt' is an app variable that is used to store the currently displayed prompt.
+
 > Set 'thePrompt' to the property of the users prompt for that given date.
+
 > Lastly, add the 'promptsCounter' number to the 'responsesArray' and display 'thePrompt' as the current prompt label.
 
 ![](https://github.com/WParkerHolland/CSC305/blob/main/logos/wiki_images/csc305_25.PNG)
